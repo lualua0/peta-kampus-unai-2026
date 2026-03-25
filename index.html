@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peta Kampus UNAI - Real View</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="sidebar">
+        <h1>🗺️ Peta Kampus UNAI 2026</h1>
+        <p>Jalan, gedung, & asrama terlihat jelas</p>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Cari gedung / asrama..."
+        />
+        <button onclick="cariLokasi()">Cari</button>
+        <div class="daftar-lokasi">
+          <p onclick="gotoLokasi('Gereja UNAI')">1. Gereja UNAI</p>
+          <p onclick="gotoLokasi('Gedung Perpustakaan')">2. Gedung Perpustakaan</p>
+          <p onclick="gotoLokasi('Gedung Administrasi & Rektorat')">
+            3. Gedung Administrasi & Rektorat
+          </p>
+          <p onclick="gotoLokasi('Asrama Joseph (Putra)')">
+            4. Asrama Joseph (Putra)
+          </p>
+          <p onclick="gotoLokasi('Asrama Samuel (Putra)')">
+            5. Asrama Samuel (Putra)
+          </p>
+          <p onclick="gotoLokasi('Asrama Daniel (Putra)')">
+            6. Asrama Daniel (Putra)
+          </p>
+          <p onclick="gotoLokasi('Asrama Ruth (Putri)')">7. Asrama Ruth (Putri)</p>
+          <p onclick="gotoLokasi('Asrama Ruth Extension')">
+            8. Asrama Ruth Extension
+          </p>
+          <p onclick="gotoLokasi('Asrama Esther (Putri)')">
+            9. Asrama Esther (Putri)
+          </p>
+          <p onclick="gotoLokasi('Asrama Naomi (Putri)')">
+            10. Asrama Naomi (Putri)
+          </p>
+          <p onclick="gotoLokasi('Kafetaria / Dining Hall')">
+            11. Kafetaria / Dining Hall
+          </p>
+          <p onclick="gotoLokasi('Student Center')">12. Student Center</p>
+        </div>
+
+        <div id="results"></div>
+      </div>
+
+      <div id="map"></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
